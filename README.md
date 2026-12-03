@@ -7,18 +7,18 @@
 **Application Development student at Cape Peninsula University of Technology**  
 Seeking a Work Integrated Learning (WIL) or internship opportunity.
 
-## Profile
+## <span aria-hidden="true">👤</span> Profile
 
-### Contact
+### <span aria-hidden="true">📇</span> Contact
 
 Kensington, Cape Town · 064-845-4933  
 [qisaacs001@gmail.com](mailto:qisaacs001@gmail.com) · [Qaasim Isaacs on LinkedIn](https://www.linkedin.com/in/qaasim-isaacs)
 
-### Career objective
+### <span aria-hidden="true">🎯</span> Career objective
 
 I am a third-year Application Development student at Cape Peninsula University of Technology. I am looking for a WIL or internship opportunity where I can apply my skills, gain practical experience and continue learning.
 
-### Technical skills
+### <span aria-hidden="true">🛠️</span> Technical skills
 
 | Area | Skills and technologies |
 | --- | --- |
@@ -27,7 +27,7 @@ I am a third-year Application Development student at Cape Peninsula University o
 | Tools | Git, GitHub and Figma |
 | Project experience | Java Swing, ESP32, RFID, Firebase and MQTT |
 
-### Education
+### <span aria-hidden="true">🎓</span> Education
 
 | Year | Institution | Qualification |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ I am a third-year Application Development student at Cape Peninsula University o
 | 2023 | Cape Peninsula University of Technology | Higher Certificate in Information and Communication Technology |
 | 2021 | Kensington High School | National Senior Certificate |
 
-### Academic projects
+### <span aria-hidden="true">💻</span> Academic projects
 
 #### Student Management System · 2025
 
@@ -49,14 +49,14 @@ I helped redesign the NSFAS mobile app in Figma. We reviewed the usability probl
 
 This project uses an ESP32 and an RFID reader to record student attendance in Firebase. It aims to reduce manual recording and make attendance information easier to manage. [Smart Attendance System repository](https://github.com/MQaasimI/Smart-Attendance-System)
 
-### References
+### <span aria-hidden="true">🤝</span> References
 
 | Name | Phone | Email |
 | --- | --- | --- |
 | Jason Sankar | 083-475-4871 | Jason@rdinformatics.co.za |
 | Waldon Hendricks | 073-469-6742 | hendricksw@cput.co.za |
 
-### [My CV (PDF)](./Documents/CV%20Of%20Qaasim%20Isaacs.pdf)
+### <span aria-hidden="true">📄</span> [My CV (PDF)](./Documents/CV%20Of%20Qaasim%20Isaacs.pdf)
 
 <div>
   <object data="./Documents/CV%20Of%20Qaasim%20Isaacs.pdf"
@@ -64,13 +64,13 @@ This project uses an ESP32 and an RFID reader to record student attendance in Fi
           aria-label="CV of Qaasim Isaacs"></object>
 </div>
 
-#### My reflection on writing my CV in Markdown
+#### <span aria-hidden="true">💭</span> My reflection on writing my CV in Markdown
 
 Creating my CV in Markdown was new to me. I used headings, links and sections to make my information easier to read. My profile image did not display correctly at first, so I checked its filename and path and used HTML to resize it. This helped me become more confident with Markdown and taught me to check the finished page carefully.
 
 ---
 
-## Mock interview
+## <span aria-hidden="true">🎙️</span> Mock interview
 
 My WIL interview covers my interests, how I handle stress, a mistake I learned from and what success means to me.
 
@@ -78,23 +78,23 @@ My WIL interview covers my interests, how I handle stress, a mistake I learned f
 
 [Watch my mock interview (MP4, 1 min 59 sec)](https://mqaasimi.github.io/Media/Mock%20interview%20of%20Qaasim%20Isaacs%20%282%29.mp4)
 
-### My reflection on the mock interview
+### <span aria-hidden="true">💭</span> My reflection on the mock interview
 
 I prepared answers about my interests, stress, mistakes and success, using my own experiences. I used the STAR method to organise the behavioural answer and recorded with a friend in a quiet space. Being on camera felt awkward at first, but preparation helped me speak more naturally. I learned to organise my thoughts and want to keep practising without rushing.
 
 ---
 
-## Publishing my portfolio with GitHub Pages
+## <span aria-hidden="true">🌐</span> Publishing my portfolio with GitHub Pages
 
 I used the README in my GitHub repository to publish my CV, interview and project evidence as one page. [My published portfolio](https://mqaasimi.github.io/)
 
-### My reflection on using GitHub Pages
+### <span aria-hidden="true">💭</span> My reflection on using GitHub Pages
 
 I followed our lecturer's guide to set up my repository and publish my portfolio. I was unfamiliar with GitHub Pages, so I tried different formatting and checked the results as I worked. This made me more comfortable learning new tools. I also learned that filenames and links need to match so other people can open my work.
 
 ---
 
-## SAEON Real-Time Rainfall Monitoring System · 2026
+## <span aria-hidden="true">🌧️</span> SAEON Real-Time Rainfall Monitoring System · 2026
 
 **Backend Developer and Tester** · 28 July to 23 October 2026
 
@@ -112,13 +112,15 @@ The sprint backlog records my work on development setup, MQTT broker configurati
 
 I was responsible for starting and monitoring the field stress test. At the October review this work was still in progress. My follow-up work included checking Firebase with Angelo and supporting Redah with final SHT31 verification.
 
-#### My reflection on backend development and testing
+#### <span aria-hidden="true">💭</span> My reflection on backend development and testing
 
 My backend and testing role helped me understand how sensor readings move through several parts of a system. The messaging, database and dashboard need to work together. I learned why each stage needs clear checks and why timestamps and units matter. I want to improve how I save test results and code references so my contribution is easier to explain.
 
-## Agile portfolio of evidence
+---
 
-### [Agile Team Charter (PDF)](./Documents/SAEON_Agile_Team_Charter.pdf)
+## <span aria-hidden="true">📁</span> Agile portfolio of evidence
+
+### <span aria-hidden="true">📄</span> [Agile Team Charter (PDF)](./Documents/SAEON_Agile_Team_Charter.pdf)
 
 <div>
   <object data="./Documents/SAEON_Agile_Team_Charter.pdf"
@@ -126,13 +128,13 @@ My backend and testing role helped me understand how sensor readings move throug
           aria-label="Agile Team Charter"></object>
 </div>
 
-#### My reflection on the team charter
+#### <span aria-hidden="true">💭</span> My reflection on the team charter
 
 The charter helped me understand my responsibilities and how my work depends on the hardware and frontend members. Clear roles and communication arrangements make teamwork easier. I also learned that completing a task includes reviewing its evidence. Next time, I would revisit the charter when responsibilities change so everyone stays clear about their role.
 
 ---
 
-### [User Stories and Tasks (PDF)](./Documents/SAEON_User_Stories_and_Tasks.pdf)
+### <span aria-hidden="true">📄</span> [User Stories and Tasks (PDF)](./Documents/SAEON_User_Stories_and_Tasks.pdf)
 
 <div>
   <object data="./Documents/SAEON_User_Stories_and_Tasks.pdf"
@@ -140,13 +142,13 @@ The charter helped me understand my responsibilities and how my work depends on 
           aria-label="User Stories and Tasks"></object>
 </div>
 
-#### My reflection on user stories and tasks
+#### <span aria-hidden="true">💭</span> My reflection on user stories and tasks
 
 The user stories helped me think about what researchers need from the system. A stored reading needs a station, time and unit to be useful. Breaking each story into tasks made the work easier to follow, while acceptance criteria showed what to check. I want to link test results directly to their stories to make progress clearer.
 
 ---
 
-### [Product Backlog (PDF)](./Documents/SAEON_Product_Backlog.pdf)
+### <span aria-hidden="true">📄</span> [Product Backlog (PDF)](./Documents/SAEON_Product_Backlog.pdf)
 
 <div>
   <object data="./Documents/SAEON_Product_Backlog.pdf"
@@ -154,13 +156,13 @@ The user stories helped me think about what researchers need from the system. A 
           aria-label="Product Backlog"></object>
 </div>
 
-#### My reflection on the product backlog
+#### <span aria-hidden="true">💭</span> My reflection on the product backlog
 
 The product backlog helped me see how the different parts of the project fit together. It showed why important work, such as Firebase checks and field testing, needs attention before optional features. I learned that priorities and statuses need regular review. I would improve this by keeping evidence links and remaining tasks updated as the work progresses.
 
 ---
 
-### [Sprint Backlog (PDF)](./Documents/SAEON_Sprint_Backlog.pdf)
+### <span aria-hidden="true">📄</span> [Sprint Backlog (PDF)](./Documents/SAEON_Sprint_Backlog.pdf)
 
 <div>
   <object data="./Documents/SAEON_Sprint_Backlog.pdf"
@@ -168,13 +170,13 @@ The product backlog helped me see how the different parts of the project fit tog
           aria-label="Sprint Backlog"></object>
 </div>
 
-#### My reflection on the sprint backlog
+#### <span aria-hidden="true">💭</span> My reflection on the sprint backlog
 
 The sprint backlog made the project more manageable by dividing it into weekly goals. It helped me understand my MQTT, Firebase and testing responsibilities. I also learned that effort estimates are different from actual hours worked. For future sprints, I want to record results and review notes as we go so the next plan reflects what happened.
 
 ---
 
-### [My Agile Logbook (PDF)](./Documents/SAEON_Agile_Logbook_Qaasim.pdf)
+### <span aria-hidden="true">📄</span> [My Agile Logbook (PDF)](./Documents/SAEON_Agile_Logbook_Qaasim.pdf)
 
 <div>
   <object data="./Documents/SAEON_Agile_Logbook_Qaasim.pdf"
@@ -182,13 +184,13 @@ The sprint backlog made the project more manageable by dividing it into weekly g
           aria-label="My Agile Logbook"></object>
 </div>
 
-#### My reflection on the Agile logbook
+#### <span aria-hidden="true">💭</span> My reflection on the Agile logbook
 
 The logbook helps me separate my own contribution from the team's work. Its questions give me a way to record progress, next steps and problems. The current entries are reconstructed, so I need to confirm and correct them using my actual records. Keeping short daily notes with task references would make this easier and more accurate in future.
 
 ---
 
-### [September WIL Project Report and Register (PDF)](./Documents/Project%20Report%20and%20register.pdf)
+### <span aria-hidden="true">📄</span> [September WIL Project Report and Register (PDF)](./Documents/Project%20Report%20and%20register.pdf)
 
 <div>
   <object data="./Documents/Project%20Report%20and%20register.pdf"
@@ -196,13 +198,13 @@ The logbook helps me separate my own contribution from the team's work. Its ques
           aria-label="September WIL project report and attendance register"></object>
 </div>
 
-#### My reflection on the project report and WIL
+#### <span aria-hidden="true">💭</span> My reflection on the project report and WIL
 
 The report connects our technical work with proposal writing, mentor involvement and the expo demonstration. It shows me that explaining a project is also part of the work. I want to keep improving how I present technical ideas clearly and keep activity records consistent so they support what I say about my contribution.
 
 ---
 
-### [Graduate Attributes and Portfolio Evidence (PDF)](./Documents/SAEON_Graduate_Attributes_and_Portfolio_Evidence.pdf)
+### <span aria-hidden="true">📄</span> [Graduate Attributes and Portfolio Evidence (PDF)](./Documents/SAEON_Graduate_Attributes_and_Portfolio_Evidence.pdf)
 
 <div>
   <object data="./Documents/SAEON_Graduate_Attributes_and_Portfolio_Evidence.pdf"
@@ -210,7 +212,7 @@ The report connects our technical work with proposal writing, mentor involvement
           aria-label="Graduate attributes and portfolio evidence"></object>
 </div>
 
-#### My reflection on the graduate attributes
+#### <span aria-hidden="true">💭</span> My reflection on the graduate attributes
 
 **Ubuntu**
 
@@ -230,15 +232,15 @@ I need to give teammates credit, protect personal information and describe my co
 
 ---
 
-## Prototype testing evidence
+## <span aria-hidden="true">🧪</span> Prototype testing evidence
 
-### Prototype photograph
+### <span aria-hidden="true">📷</span> Prototype photograph
 
 ![ESP32 breadboard setup with the DHT11 test sensor and rain-gauge equipment](./Media/Testing_Evidence_2.jpeg)
 
 Our bench setup with the ESP32, the DHT11 used for testing and the rain-gauge equipment.
 
-### Testing video
+### <span aria-hidden="true">🎬</span> Testing video
 
 The serial monitor shows rain tips, rainfall and an exploratory soil-moisture reading. The clip records a local bench test. Soil moisture was outside the final scope. Cloud delivery, final calibration and outdoor performance needed separate checks.
 
@@ -246,6 +248,6 @@ The serial monitor shows rain tips, rainfall and an exploratory soil-moisture re
 
 [Watch the prototype bench test (MP4, 26 sec)](https://mqaasimi.github.io/Media/Testing_Evidence.mp4)
 
-### My reflection on the photograph and testing video
+### <span aria-hidden="true">💭</span> My reflection on the photograph and testing video
 
 The photograph and video make the prototype easier to understand. They also remind me to explain exactly what a test shows. Serial readings alone do not confirm accuracy or outdoor performance. For future tests, I want to record the date, sensor, expected result and observed result so the evidence is easier to follow.
